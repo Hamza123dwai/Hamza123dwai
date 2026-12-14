@@ -67,8 +67,8 @@ I'm a **Computer & Automatic Control Engineer** and a **lecturer in the Departme
 
 ## 🎓 Education & awards
 
-- **M.Sc. in Computer & Automatic Control Engineering**, Tishreen University (in progress)
-- **B.Sc. in Computer & Automatic Control Engineering**, Tishreen University (2018 – 2023), grade **82.5%**
+- **M.Sc. in Computer & Automatic Control Engineering**, Lattakia University (in progress)
+- **B.Sc. in Computer & Automatic Control Engineering**, Lattakia University (2018 – 2023), grade **82.5%**
 - 🏆 Academic Excellence Certificate: **ranked 1st** in the 2nd academic year (2021)
 - 🏆 Academic Excellence Certificate: **ranked 2nd** in the 1st academic year (2020)
 
