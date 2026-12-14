@@ -1,3 +1,4 @@
+<p align="center"><img src="profile.png" width="160" alt="Hamza Dwai" /></p>
 <h1 align="center">Hamza Dwai</h1>
 <h3 align="center">AI Engineer · Computer & Automatic Control Engineer · University Lecturer in Artificial Intelligence</h3>
 
