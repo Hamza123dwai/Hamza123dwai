@@ -1,5 +1,11 @@
-<h1 align="center">Hi there 👋 I build AI applications</h1>
-<p align="center"><b>AI / Machine Learning Engineer</b> · NLP & LLMs · Computer Vision · Applied ML</p>
+<h1 align="center">Hamza Dwai</h1>
+<h3 align="center">AI Engineer · Computer & Automatic Control Engineer · University Lecturer in Artificial Intelligence</h3>
+
+<p align="center">
+  <a href="mailto:hamza123dwai@gmail.com"><img src="https://img.shields.io/badge/Email-hamza123dwai%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
+  <img src="https://img.shields.io/badge/Location-Latakia%2C%20Syria-2E7D32?style=flat-square&logo=googlemaps&logoColor=white" />
+  <img src="https://img.shields.io/badge/Languages-Arabic%20%7C%20English%20(B2)-1565C0?style=flat-square" />
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
@@ -11,23 +17,25 @@
   <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
   <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white" />
 </p>
 
-## About me
+## 👋 About me
 
-I design and deliver end-to-end AI projects, from **data collection and cleaning** to **model training, evaluation and interactive demos** (Gradio, Flask, desktop GUIs). My work focuses on taking AI from research notebooks to tools that people can use.
+I'm a **Computer & Automatic Control Engineer** and a **lecturer in the Department of Artificial Intelligence at Lattakia University**. I am currently studying for a **Master's degree** at Tishreen University. Since 2019 I have built AI solutions for clients as a freelancer, taking each project end to end: **data collection and cleaning, model training and evaluation, and an interface that people can use** (Gradio, Flask or desktop apps).
 
-> مطوّر تطبيقات ذكاء اصطناعي: معالجة اللغات الطبيعية ونماذج اللغة الكبيرة، والرؤية الحاسوبية، وتعلّم الآلة، وتطبيقات سطح المكتب وقواعد البيانات، والأنظمة المدمجة.
+> مهندس حواسيب وتحكم آلي، ومحاضر في قسم الذكاء الاصطناعي بجامعة اللاذقية. أطوّر حلول ذكاء اصطناعي متكاملة في معالجة اللغات الطبيعية ونماذج اللغة الكبيرة، والرؤية الحاسوبية، وتعلّم الآلة، إضافة إلى تطبيقات سطح المكتب وقواعد البيانات والأنظمة المدمجة.
 
-## What I work on
+## 🧠 What I work on
 
 | Area | Tools & techniques |
 |---|---|
-| 🧠 **NLP & LLMs** | Transformers fine-tuning (BERT, DeBERTa-v3, DistilBERT, AraBERT, T5), LLM hallucination detection, AI-text detection, sentiment & emotion analysis in **Arabic and English** |
-| 👁️ **Computer Vision** | Object detection (YOLO11), transfer learning (EfficientNet, MobileNetV2), pose estimation (MediaPipe), generative face models (U-Net, StyleGAN-based SAM) |
-| 📊 **Machine Learning & Data** | Classification, clustering, recommender systems, feature engineering, SMOTE, XGBoost, web scraping & data pipelines |
-| 🖥️ **Applications** | Flask web apps, Gradio demos, desktop apps in **C# + MySQL**, Tkinter GUIs |
-| ⚙️ **Embedded systems** | Arduino and AVR (Bascom) circuits simulated in Proteus |
+| **NLP & LLMs** | Fine-tuning Transformers (BERT, DeBERTa-v3, DistilBERT, AraBERT, T5), LLM hallucination detection, AI-generated text detection, sentiment & emotion analysis in **Arabic and English** |
+| **Computer Vision** | Object detection (YOLO11), transfer learning (EfficientNet, MobileNetV2), pose estimation (MediaPipe), anomaly detection, generative face models (U-Net, StyleGAN-based SAM) |
+| **Machine Learning & Data** | Classification, clustering, recommender systems, feature engineering, imbalanced data (SMOTE), XGBoost, web scraping & data pipelines |
+| **Applications** | Flask web apps, Gradio demos, desktop apps in **C# + MySQL**, Flutter, Tkinter |
+| **Embedded systems** | Arduino and AVR (Bascom) automation and sensor systems, simulated in Proteus |
+| **Classic AI** | Knowledge-based systems (CLIPS), Prolog, fuzzy logic and evolutionary algorithms |
 
 ## ⭐ Featured projects
 
@@ -40,7 +48,7 @@ I design and deliver end-to-end AI projects, from **data collection and cleaning
 | 😊 [**Bilingual Emotion Recognition**](https://github.com/Hamza123dwai/bilingual-emotion-recognition) | Emotion detection in Arabic and English tweets | BiLSTM → BERT (92.8%) + AraBERT · language auto-detect |
 | 📝 [**Grammar Error Correction (T5)**](https://github.com/Hamza123dwai/grammar-error-correction-t5) | Fixes grammatical errors in English sentences | 3-stage T5 fine-tuning · GLEU 0.798 on JFLEG |
 
-## More projects
+## 📂 More projects
 
 | Domain | Project |
 |---|---|
@@ -48,10 +56,19 @@ I design and deliver end-to-end AI projects, from **data collection and cleaning
 | Healthcare AI | [Diabetic Retinopathy Grading](https://github.com/Hamza123dwai/diabetic-retinopathy-detection) |
 | ML & analytics | [Employee Attrition Prediction & HR Analytics](https://github.com/Hamza123dwai/employee-attrition-prediction) · [Movie Recommender & Review Sentiment (LSTM)](https://github.com/Hamza123dwai/movie-recommender-and-review-sentiment) |
 
-## How I work
+## 💼 Experience
 
-- Every project starts with the **data**: I clean it, balance the classes and make sure no information leaks between the train and test splits.
-- I compare **classical baselines with deep models**, and I report honest metrics (F1, ROC-AUC, confusion matrices).
-- I deliver a **usable interface** (Gradio, Flask or a desktop GUI) so that non-technical users can try the model.
+- **Lecturer & Engineer, Lattakia University** (2024 – present)
+  - *Faculty of Informatics Engineering, Department of Artificial Intelligence:* practical sessions in AI Principles (Prolog), Knowledge-Based Systems (CLIPS), Fuzzy Logic & Evolutionary Algorithms (Python), Natural Language Processing and Virtual Reality (WebVR). Assistant supervisor for graduation projects.
+  - Also taught C++ programming, Compiler Construction, Systems Analysis, Information Systems Engineering and Computer Skills in the Faculty of Applied Engineering, the Faculty of MEE (Computer Engineering Department) and the Software Engineering Department.
+- **Freelance AI & Software Engineer** (2019 – present): AI, machine-learning and computer-vision solutions for clients; desktop apps in C# + MySQL; Arduino automation systems.
+- **Software Trainer, A2Z Center** (2021 – 2023): C++, C#, Java, Python, Visual Basic, MySQL, Arduino.
+
+## 🎓 Education & awards
+
+- **M.Sc. in Computer & Automatic Control Engineering**, Tishreen University (in progress)
+- **B.Sc. in Computer & Automatic Control Engineering**, Tishreen University (2018 – 2023), grade **82.5%**
+- 🏆 Academic Excellence Certificate: **ranked 1st** in the 2nd academic year (2021)
+- 🏆 Academic Excellence Certificate: **ranked 2nd** in the 1st academic year (2020)
 
 <p align="center"><i>Open to opportunities in AI engineering and applied machine learning. Feel free to reach out!</i></p>
